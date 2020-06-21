@@ -49,7 +49,7 @@ If you run on a server host, please make sure that you are allowed to upload cus
 
 # What is compatible
 
-Take a look at our compatibility list [here (Google Sheets)](https://docs.google.com/spreadsheets/d/1ZiDUcVUNO86vu0PpT4W2n0yEjbeNdvrkVjPkSxrMGbk), there is a macro you can use to filter for a specific plugin
+Take a look at our compatibility list [here (Google Sheets)](https://docs.google.com/spreadsheets/d/1ZiDUcVUNO86vu0PpT4W2n0yEjbeNdvrkVjPkSxrMGbk). There is an option within the bar at the top labeled "Search" which will filter out all entries that do not comply to what you are searching for
 
 ## My plugin isn't listed
 
